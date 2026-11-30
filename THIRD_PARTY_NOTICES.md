@@ -1,6 +1,6 @@
 # Third-party notices
 
-Dictado's own source code is under the [MIT License](LICENSE). It depends on the following projects,
+Subtitula's own source code is under the [MIT License](LICENSE). It depends on the following projects,
 fetched by Swift Package Manager at build time (versions from `Package.resolved`).
 
 ## Swift packages
@@ -24,7 +24,7 @@ fetched by Swift Package Manager at build time (versions from `Package.resolved`
 
 ## Models
 
-The models are **not included** in this repository or in the built app. Dictado downloads them from
+The models are **not included** in this repository or in the built app. Subtitula downloads them from
 Hugging Face on first use, and they remain under their own terms:
 
 | Model | Source | License |

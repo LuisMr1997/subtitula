@@ -1,4 +1,4 @@
-# Contributing to Dictado
+# Contributing to Subtitula
 
 Thanks for your interest! Issues, ideas, translations and code are all welcome. Discussions can be in
 English or Spanish.
@@ -14,7 +14,7 @@ English or Spanish.
 Follow [docs/INSTALL.md](docs/INSTALL.md) to build the app. Then:
 
 ```sh
-cd Packages/DictadoCore
+cd Packages/SubtitulaCore
 swift test                       # unit tests for all captioning logic, no models needed
 ```
 
@@ -33,11 +33,11 @@ arguments to the scheme, for example `--selftest-ui --settings --menu` for UI sc
 
 See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). In short:
 
-- **Logic without UI, models or Core Audio → `Packages/DictadoCore`, with tests.** This is where
+- **Logic without UI, models or Core Audio → `Packages/SubtitulaCore`, with tests.** This is where
   segmentation, the commit policy, phrase formatting, the caption feed, preferences and bar layout live.
-- **New recognition or translation engine →** an adapter `actor` in `Dictado/Recognition` or
-  `Dictado/Translation` that conforms to `SpeechRecognizer` or `Translator`.
-- **UI →** `Dictado/UI/…`, one view per file when it is more than a few lines. Views read shared state
+- **New recognition or translation engine →** an adapter `actor` in `Subtitula/Recognition` or
+  `Subtitula/Translation` that conforms to `SpeechRecognizer` or `Translator`.
+- **UI →** `Subtitula/UI/…`, one view per file when it is more than a few lines. Views read shared state
   from the environment; leaf views take plain values.
 
 ## Coding guidelines
@@ -53,7 +53,7 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). In short:
 
 ## Tests
 
-- Every change to `DictadoCore` comes with tests (Swift Testing, `@Test`, `#expect`). Write the
+- Every change to `SubtitulaCore` comes with tests (Swift Testing, `@Test`, `#expect`). Write the
   failing test first when fixing a bug.
 - Changes to capture, models or the pipeline: run `Scripts/run-diagnostics.sh` and paste the latency
   line in the pull request.
@@ -69,6 +69,6 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). In short:
 
 ## Localization
 
-The interface's source language is Spanish (`Dictado/Resources/Localizable.xcstrings`). Adding a new
+The interface's source language is Spanish (`Subtitula/Resources/Localizable.xcstrings`). Adding a new
 language means adding it in Xcode (*Project › Info › Localizations*) and translating the catalog.
 Note that the captions themselves are always translated into Spanish for now.

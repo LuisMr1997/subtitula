@@ -1,6 +1,6 @@
 # User guide
 
-Dictado's interface is in Spanish. This guide names each control as it appears in the app.
+Subtitula's interface is in Spanish. This guide names each control as it appears in the app.
 
 ## The menu
 
@@ -60,7 +60,7 @@ With Apple Translation selected, languages without a pack automatically use Tran
 
 - **Meetings:** pick the meeting app (Teams, Zoom, your browser) instead of *Todo el audio del Mac*,
   so notification sounds and music are ignored.
-- **Headphones:** they don't matter. Dictado reads the audio before it reaches the output device.
+- **Headphones:** they don't matter. Subtitula reads the audio before it reaches the output device.
 - **Your own voice is not translated,** only what apps play.
 - **Fast speakers or videos:** use *Marquesina*, or reduce the font size so more fits.
 - **Reading over a video:** turn on *Fijar barra* so the bar doesn't intercept clicks.

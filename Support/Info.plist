@@ -3,6 +3,6 @@
 <plist version="1.0">
 <dict>
 	<key>NSAudioCaptureUsageDescription</key>
-	<string>Dictado escucha el audio de tus apps (Teams, Zoom, navegador) para transcribirlo y traducirlo al español en tu Mac.</string>
+	<string>Subtitula escucha el audio de tus apps (Teams, Zoom, navegador) para transcribirlo y traducirlo al español en tu Mac.</string>
 </dict>
 </plist>

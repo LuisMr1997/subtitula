@@ -1,18 +1,18 @@
 #!/bin/bash
-# Builds Dictado with diagnostics (Release optimizations + DIAGNOSTICS flag) and runs the
+# Builds Subtitula with diagnostics (Release optimizations + DIAGNOSTICS flag) and runs the
 # end-to-end checks with real models. Usage: Scripts/run-diagnostics.sh [audio-dir]
-# Writes ~/Library/Logs/Dictado/diagnostics.log. Needs `say` voices: Samantha (en_US) and any pt_BR voice.
+# Writes ~/Library/Logs/Subtitula/diagnostics.log. Needs `say` voices: Samantha (en_US) and any pt_BR voice.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-DERIVED="${DICTADO_DERIVED_DATA:-$HOME/Library/Developer/Xcode/DerivedData/Dictado-diagnostics}"
-AUDIO="${1:-${TMPDIR:-/tmp}/dictado-audio}"
-LOG="$HOME/Library/Logs/Dictado/diagnostics.log"
-APP="$DERIVED/Build/Products/Release/Dictado.app"
+DERIVED="${SUBTITULA_DERIVED_DATA:-$HOME/Library/Developer/Xcode/DerivedData/Subtitula-diagnostics}"
+AUDIO="${1:-${TMPDIR:-/tmp}/subtitula-audio}"
+LOG="$HOME/Library/Logs/Subtitula/diagnostics.log"
+APP="$DERIVED/Build/Products/Release/Subtitula.app"
 
 echo "== build (Release + DIAGNOSTICS)"
-xcodebuild -scheme Dictado -configuration Release -derivedDataPath "$DERIVED" \
-    -skipMacroValidation -skipPackagePluginValidation DICTADO_EXTRA_CONDITIONS=DIAGNOSTICS build -quiet
+xcodebuild -scheme Subtitula -configuration Release -derivedDataPath "$DERIVED" \
+    -skipMacroValidation -skipPackagePluginValidation SUBTITULA_EXTRA_CONDITIONS=DIAGNOSTICS build -quiet
 
 mkdir -p "$AUDIO"
 [ -f "$AUDIO/en.aiff" ] || say -v Samantha -o "$AUDIO/en.aiff" "Good morning everyone. Let's review the quarterly numbers before the client meeting. I'd like each team to send me a short plan by Friday."

@@ -23,8 +23,8 @@ First public release.
 - Menu bar popover and a settings window (General, Lectura, Apariencia, Tamaño y posición, Modelos,
   Acerca de) with live preview and precise size and position controls.
 - Open at login, optional Dock icon and desktop shortcut.
-- `DictadoCore` Swift package with unit tests, and end-to-end diagnostics with a latency report.
+- `SubtitulaCore` Swift package with unit tests, and end-to-end diagnostics with a latency report.
 - Configurable code signing: ad-hoc by default, optional local certificate.
 
-[Unreleased]: https://github.com/LuisMr1997/dictado/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/LuisMr1997/dictado/releases/tag/v1.0.0
+[Unreleased]: https://github.com/LuisMr1997/subtitula/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/LuisMr1997/subtitula/releases/tag/v1.0.0

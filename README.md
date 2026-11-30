@@ -1,19 +1,19 @@
 <div align="center">
 
-# Dictado
+# Subtitula
 
 **Live Spanish subtitles for anything you hear on your Mac.**
-Teams, Zoom, Meet, YouTube, podcasts, any app: Dictado listens to its audio, transcribes it and
+Teams, Zoom, Meet, YouTube, podcasts, any app: Subtitula listens to its audio, transcribes it and
 translates it to Spanish in a floating Liquid Glass bar. 100% on-device, free and open source.
 
 [Español](README.es.md) · [Install](docs/INSTALL.md) · [User guide](docs/USER_GUIDE.md) ·
 [Troubleshooting](docs/TROUBLESHOOTING.md) · [Architecture](docs/ARCHITECTURE.md)
 
-![Dictado subtitles bar](docs/images/bar-subtitles.png)
+![Subtitula subtitles bar](docs/images/bar-subtitles.png)
 
 </div>
 
-## Why Dictado
+## Why Subtitula
 
 - **Any app, not just one.** Listen to the whole Mac or pick a single app (only Teams, only Chrome…).
   Audio is captured digitally, so it works with headphones and AirPods.
@@ -47,19 +47,19 @@ translates it to Spanish in a floating Liquid Glass bar. 100% on-device, free an
 ## Quick start
 
 ```sh
-git clone https://github.com/LuisMr1997/dictado.git
-cd dictado
+git clone https://github.com/LuisMr1997/subtitula.git
+cd subtitula
 xcodebuild -downloadComponent MetalToolchain     # once, needed by MLX
-xcodebuild -scheme Dictado -configuration Release -derivedDataPath build \
+xcodebuild -scheme Subtitula -configuration Release -derivedDataPath build \
   -skipMacroValidation -skipPackagePluginValidation build
-cp -R build/Build/Products/Release/Dictado.app /Applications/
-open /Applications/Dictado.app
+cp -R build/Build/Products/Release/Subtitula.app /Applications/
+open /Applications/Subtitula.app
 ```
 
 Click the captions icon in the menu bar, choose what to listen to and press **Empezar a traducir**.
 macOS asks once for permission to record system audio.
 
-Prefer Xcode? Open `Dictado.xcodeproj`, select the **Dictado** scheme and press ⌘R.
+Prefer Xcode? Open `Subtitula.xcodeproj`, select the **Subtitula** scheme and press ⌘R.
 No Apple Developer account is needed. The full walkthrough is in [docs/INSTALL.md](docs/INSTALL.md).
 
 > There are no prebuilt downloads yet: distributing an app requires Apple notarization. The first
@@ -82,14 +82,14 @@ recognition passes agree on it, which is why the text never flickers. Details in
 
 ## Privacy
 
-Dictado only uses the network to download the models from Hugging Face the first time. Audio is
+Subtitula only uses the network to download the models from Hugging Face the first time. Audio is
 processed in memory and discarded: nothing is written to disk and there is no telemetry. It hears
 what your apps play, not your microphone. See [SECURITY.md](SECURITY.md).
 
 ## Development
 
 ```sh
-cd Packages/DictadoCore && swift test     # core logic, no models needed, < 1 s
+cd Packages/SubtitulaCore && swift test     # core logic, no models needed, < 1 s
 Scripts/run-diagnostics.sh                # end-to-end with real models + latency report
 ```
 
@@ -108,7 +108,7 @@ especially:
 
 ## Credits and license
 
-Dictado is released under the [MIT License](LICENSE). It builds on
+Subtitula is released under the [MIT License](LICENSE). It builds on
 [Whisper](https://github.com/openai/whisper) (OpenAI),
 [WhisperKit](https://github.com/argmaxinc/argmax-oss-swift) (Argmax),
 [TranslateGemma](https://huggingface.co/google/translategemma-4b-it) (Google),

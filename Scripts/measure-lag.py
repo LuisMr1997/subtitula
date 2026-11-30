@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Estimate per-word caption lag from a Dictado diagnostics log (Scripts/run-diagnostics.sh).
+"""Estimate per-word caption lag from a Subtitula diagnostics log (Scripts/run-diagnostics.sh).
 
 Assumes steady speech (synthetic `say` audio): word k is spoken at ~k / rate seconds,
 rate = total words / audio duration. Lag of a word = time it was shown - time it was spoken.

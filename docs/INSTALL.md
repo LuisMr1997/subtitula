@@ -1,6 +1,6 @@
-# Installing Dictado
+# Installing Subtitula
 
-Dictado is distributed as source code. This guide takes you from a fresh clone to a running app.
+Subtitula is distributed as source code. This guide takes you from a fresh clone to a running app.
 
 1. [Check the requirements](#1-requirements)
 2. [Prepare Xcode](#2-prepare-xcode)
@@ -19,7 +19,7 @@ Dictado is distributed as source code. This guide takes you from a fresh clone t
 - About **4 GB of free disk** for the models and about 2 GB for the build.
 - An internet connection the first time, to download the Swift packages and the models.
 
-Memory: Whisper and TranslateGemma together use around 3–4 GB while translating. Dictado was
+Memory: Whisper and TranslateGemma together use around 3–4 GB while translating. Subtitula was
 developed on a 16 GB M4; 8 GB Macs should work with the Apple translation engine, but this has not
 been tested yet. Reports are welcome.
 
@@ -36,8 +36,8 @@ xcodebuild -downloadComponent MetalToolchain
 ## 3. Get the code
 
 ```sh
-git clone https://github.com/LuisMr1997/dictado.git
-cd dictado
+git clone https://github.com/LuisMr1997/subtitula.git
+cd subtitula
 ```
 
 ## 4. Signing
@@ -65,18 +65,18 @@ works:
 
 ### With Xcode
 
-1. Open `Dictado.xcodeproj`.
+1. Open `Subtitula.xcodeproj`.
 2. Wait until Xcode finishes resolving the Swift packages (status bar at the top).
-3. Select the **Dictado** scheme and **My Mac**, then press **⌘R**.
+3. Select the **Subtitula** scheme and **My Mac**, then press **⌘R**.
 
 If Xcode asks to trust the `MLXHuggingFaceMacros` macro, choose **Trust & Enable**.
 
 ### From the terminal
 
 ```sh
-xcodebuild -scheme Dictado -configuration Release -derivedDataPath build \
+xcodebuild -scheme Subtitula -configuration Release -derivedDataPath build \
   -skipMacroValidation -skipPackagePluginValidation build
-cp -R build/Build/Products/Release/Dictado.app /Applications/
+cp -R build/Build/Products/Release/Subtitula.app /Applications/
 ```
 
 The first build compiles MLX and takes several minutes; later builds are incremental.
@@ -85,12 +85,12 @@ The first build compiles MLX and takes several minutes; later builds are increme
 ## 6. First launch
 
 ```sh
-open /Applications/Dictado.app
+open /Applications/Subtitula.app
 ```
 
-1. A captions icon appears in the **menu bar** (Dictado opens no window at launch). It also shows
+1. A captions icon appears in the **menu bar** (Subtitula opens no window at launch). It also shows
    in the Dock unless you turn off *Ajustes › General › Mostrar en el Dock*.
-2. Dictado starts downloading **Whisper** (about 1.5 GB) in the background. The menu shows the
+2. Subtitula starts downloading **Whisper** (about 1.5 GB) in the background. The menu shows the
    progress. TranslateGemma (about 2.1 GB) is only downloaded when it is needed.
 3. Open the menu, choose **Escuchar** (whole Mac or one app) and press **Empezar a traducir**.
 4. macOS asks for permission to **record system audio**. Allow it. You can review it later in
@@ -101,13 +101,13 @@ Model locations:
 
 | Model | Location |
 |---|---|
-| Whisper large-v3-turbo (Core ML) | `~/Library/Application Support/Dictado/models` |
+| Whisper large-v3-turbo (Core ML) | `~/Library/Application Support/Subtitula/models` |
 | TranslateGemma 4B (MLX, 4-bit) | `~/.cache/huggingface/hub/models--mlx-community--translategemma-4b-it-4bit` |
 
 ## 7. Optional: Apple translation languages
 
 The default engine is Apple Translation, which is fast and light on memory. It needs the language
-pack for each spoken language. You can download them from Dictado (**Ajustes › Modelos**) or from
+pack for each spoken language. You can download them from Subtitula (**Ajustes › Modelos**) or from
 **System Settings › General › Language & Region › Translation Languages**.
 
 Languages without an installed pack are translated with TranslateGemma automatically, so this step is
@@ -117,10 +117,10 @@ optional.
 
 ```sh
 git pull
-xcodebuild -scheme Dictado -configuration Release -derivedDataPath build \
+xcodebuild -scheme Subtitula -configuration Release -derivedDataPath build \
   -skipMacroValidation -skipPackagePluginValidation build
-pkill -x Dictado; rm -rf /Applications/Dictado.app
-cp -R build/Build/Products/Release/Dictado.app /Applications/
+pkill -x Subtitula; rm -rf /Applications/Subtitula.app
+cp -R build/Build/Products/Release/Subtitula.app /Applications/
 ```
 
 Your settings and the downloaded models are kept.
@@ -128,13 +128,13 @@ Your settings and the downloaded models are kept.
 ## 9. Uninstalling
 
 ```sh
-pkill -x Dictado
-rm -rf /Applications/Dictado.app
-rm -rf ~/Library/Application\ Support/Dictado ~/Library/Logs/Dictado
+pkill -x Subtitula
+rm -rf /Applications/Subtitula.app
+rm -rf ~/Library/Application\ Support/Subtitula ~/Library/Logs/Subtitula
 rm -rf ~/.cache/huggingface/hub/models--mlx-community--translategemma-4b-it-4bit
-defaults delete com.luismarin.Dictado
-tccutil reset All com.luismarin.Dictado      # forgets the audio permission
+defaults delete com.luismarin.Subtitula
+tccutil reset All com.luismarin.Subtitula      # forgets the audio permission
 ```
 
-If you enabled *Abrir Dictado al iniciar sesión*, turn it off first or remove it from
+If you enabled *Abrir Subtitula al iniciar sesión*, turn it off first or remove it from
 **System Settings › General › Login Items**.

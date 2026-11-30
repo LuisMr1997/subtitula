@@ -1,4 +1,4 @@
-// Code signing for the Dictado target.
+// Code signing for the Subtitula target.
 //
 // Default: ad-hoc ("Sign to Run Locally"). Works on any Mac without an Apple Developer account.
 // macOS may ask again for the audio-capture permission after each rebuild, because an ad-hoc

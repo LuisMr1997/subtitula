@@ -1,6 +1,6 @@
 # Architecture
 
-Dictado is split into a **pure Swift package** with all the captioning logic and a **macOS app**
+Subtitula is split into a **pure Swift package** with all the captioning logic and a **macOS app**
 that plugs the real audio, models and UI into it. The package has no dependency on models, Core
 Audio or SwiftUI, so it is fully unit tested and runs its tests in a fraction of a second.
 
@@ -10,7 +10,7 @@ Audio or SwiftUI, so it is fully unit tested and runs its tests in a fraction of
 AudioTapCapture            Core Audio process tap on the selected app(s), converted to 16 kHz mono
       │  [Float] chunks (ordered AsyncStream)
       ▼
-CaptionPipeline (actor)    DictadoCore
+CaptionPipeline (actor)    SubtitulaCore
   ├─ SpeechSegmenter       voice activity, cuts at the quietest frame (soft 4 s, hard 7 s)
   ├─ SpeechRecognizer ───► WhisperRecognizer (actor, WhisperKit, Neural Engine)
   ├─ StreamingCommitter    LocalAgreement-2: a word is committed when two hypotheses agree
@@ -31,8 +31,8 @@ which is what keeps the bar readable.
 ## Source layout
 
 ```
-Dictado/                      macOS app target
-  App/                        DictadoApp (entry point), AppDelegate (composition root),
+Subtitula/                      macOS app target
+  App/                        SubtitulaApp (entry point), AppDelegate (composition root),
                               WindowRouter (bar visibility, settings), SystemIntegration (Dock, login item)
   Capture/                    AudioTapCapture, AudioProcesses (running apps with audio), AudioSource
   Recognition/                WhisperRecognizer
@@ -45,7 +45,7 @@ Dictado/                      macOS app target
   Support/                    AppPaths, observation helper, UI extensions of the settings types
   Diagnostics/                end-to-end self-tests, compiled only with the DIAGNOSTICS flag
   Resources/                  asset catalog, Localizable.xcstrings (source language: Spanish)
-Packages/DictadoCore/         pure logic + tests
+Packages/SubtitulaCore/         pure logic + tests
   Audio/                      SpeechSegmenter
   Captions/                   CaptionPipeline, StreamingCommitter, FragmentFormatter, CaptionFeed, CaptionEvent
   Ports/                      SpeechRecognizer, Translator, FallbackTranslator
@@ -76,7 +76,7 @@ Each field decodes independently and falls back to its default, so a new or unkn
 the rest. Settings from the first versions (one key per setting) are migrated once.
 
 **Diagnostics.** Self-tests that need real models and audio (`--selftest-file`, `--selftest-live`,
-`--selftest-tap`, `--selftest-ui`) are compiled only when `DICTADO_EXTRA_CONDITIONS=DIAGNOSTICS`
+`--selftest-tap`, `--selftest-ui`) are compiled only when `SUBTITULA_EXTRA_CONDITIONS=DIAGNOSTICS`
 is set (Debug builds set it). Release builds contain none of that code.
 
 ## Models

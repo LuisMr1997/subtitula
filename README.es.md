@@ -1,15 +1,15 @@
 <div align="center">
 
-# Dictado
+# Subtitula
 
 **Subtítulos en español, en vivo, de todo lo que suena en tu Mac.**
-Teams, Zoom, Meet, YouTube, podcasts o cualquier app: Dictado escucha su audio, lo transcribe y lo
+Teams, Zoom, Meet, YouTube, podcasts o cualquier app: Subtitula escucha su audio, lo transcribe y lo
 traduce al español en una barra flotante de Liquid Glass. Todo en tu Mac, gratis y de código abierto.
 
 [English](README.md) · [Instalación](docs/INSTALL.md) · [Guía de uso](docs/USER_GUIDE.md) ·
 [Solución de problemas](docs/TROUBLESHOOTING.md) · [Arquitectura](docs/ARCHITECTURE.md)
 
-![Barra de subtítulos de Dictado](docs/images/bar-subtitles.png)
+![Barra de subtítulos de Subtitula](docs/images/bar-subtitles.png)
 
 </div>
 
@@ -40,13 +40,13 @@ traduce al español en una barra flotante de Liquid Glass. Todo en tu Mac, grati
 ## Instalación rápida
 
 ```sh
-git clone https://github.com/LuisMr1997/dictado.git
-cd dictado
+git clone https://github.com/LuisMr1997/subtitula.git
+cd subtitula
 xcodebuild -downloadComponent MetalToolchain     # una sola vez, lo necesita MLX
-xcodebuild -scheme Dictado -configuration Release -derivedDataPath build \
+xcodebuild -scheme Subtitula -configuration Release -derivedDataPath build \
   -skipMacroValidation -skipPackagePluginValidation build
-cp -R build/Build/Products/Release/Dictado.app /Applications/
-open /Applications/Dictado.app
+cp -R build/Build/Products/Release/Subtitula.app /Applications/
+open /Applications/Subtitula.app
 ```
 
 Luego haz clic en el ícono de subtítulos de la barra de menús, elige qué escuchar y pulsa
@@ -56,7 +56,7 @@ Paso a paso completo (firma, permisos, idiomas de Apple): [docs/INSTALL.md](docs
 
 ## Preguntas frecuentes
 
-- **¿Funciona en una reunión con audífonos?** Sí. Dictado toma el audio de la app antes de que llegue
+- **¿Funciona en una reunión con audífonos?** Sí. Subtitula toma el audio de la app antes de que llegue
   a los audífonos.
 - **¿Traduce lo que yo digo?** No. Solo escucha lo que reproducen las apps, no tu micrófono.
 - **¿Necesita internet?** Solo para descargar los modelos la primera vez.

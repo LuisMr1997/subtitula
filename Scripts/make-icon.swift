@@ -1,4 +1,4 @@
-// Renders the Dictado app icon (1024x1024) to the path given as argument.
+// Renders the Subtitula app icon (1024x1024) to the path given as argument.
 // Run: swift Support/make-icon.swift <out.png>
 import AppKit
 

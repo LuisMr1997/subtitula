@@ -47,5 +47,5 @@ body:
     id: logs
     attributes:
       label: Logs
-      description: Output of `log show --last 5m --predicate 'subsystem == "com.luismarin.Dictado"'`
+      description: Output of `log show --last 5m --predicate 'subsystem == "com.luismarin.Subtitula"'`
       render: text
