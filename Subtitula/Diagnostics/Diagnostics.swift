@@ -12,7 +12,7 @@ import SwiftUI
 ///   --selftest-live <audio>   plays the file, taps only that process (muted), streams captions (EMIT lines)
 ///                             flags: --sentences (pace), --gemma (engine)
 ///   --selftest-tap <seconds>  captures system audio and reports what arrived
-///   --selftest-ui [--marquee] [--settings] [--menu]   sample captions for screenshots
+///   --selftest-ui [--marquee] [--original] [--settings] [--menu] [--backdrop]   sample captions for screenshots
 enum Diagnostics {
     private static var menuWindow: NSWindow?
 
@@ -36,6 +36,7 @@ enum Diagnostics {
         if arguments.contains("--selftest-ui") {
             app.session.showSampleCaptions()
             if arguments.contains("--marquee") { app.preferences.bar.style = .marquee }
+            if arguments.contains("--original") { app.preferences.bar.showOriginal = true }
             if arguments.contains("--settings") { app.showSettings(activate: false) }
             if arguments.contains("--menu") {
                 // The MenuBarExtra popover cannot be opened headless; host the same view in a window.

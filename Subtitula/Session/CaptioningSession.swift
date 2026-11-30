@@ -222,10 +222,16 @@ extension CaptioningSession {
     func showSampleCaptions() {
         state = .listening
         speaking = true
-        feed = CaptionFeed(lines: CaptionLine.samples + [CaptionLine(
-            original: "Next, I want to talk about the hiring plan for",
-            translation: "A continuación, quiero hablar sobre el plan de contratación para", language: "en",
-            isOpen: true)])
+        // Lines that explain the app itself, so the screenshot shows what it does.
+        feed = CaptionFeed(lines: [
+            CaptionLine(
+                original: "Every word is transcribed and translated right on your Mac.",
+                translation: "Cada palabra se transcribe y se traduce en tu propio Mac.", language: "en"),
+            CaptionLine(
+                original: "This meeting is in English, but you are reading it in Spanish.",
+                translation: "Esta reunión es en inglés, pero tú la estás leyendo en español.", language: "en",
+                isOpen: true),
+        ])
     }
 }
 #endif

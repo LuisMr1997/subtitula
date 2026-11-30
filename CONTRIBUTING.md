@@ -27,7 +27,8 @@ Portuguese voice; add them in System Settings › Accessibility › Spoken Conte
 and the models, and it uses a separate settings domain, so it never changes your own settings.
 
 Debug builds include the diagnostics automatically. You can also run them from Xcode by adding
-arguments to the scheme, for example `--selftest-ui --settings --menu` for UI screenshots.
+arguments to the scheme, for example `--selftest-ui --settings --menu` for UI screenshots
+(add `--original --backdrop` for the README bar image, which shows the English source line).
 
 ## Where things go
 
