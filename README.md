@@ -1,15 +1,25 @@
 <div align="center">
 
-# Subtitula
+<img src="docs/images/icon.png" width="112" alt="Subtitula app icon">
+
+# Subtitula: live subtitles and real-time translation for Mac
 
 **Live Spanish subtitles for anything you hear on your Mac.**
 Teams, Zoom, Meet, YouTube, podcasts, any app: Subtitula listens to its audio, transcribes it and
 translates it to Spanish in a floating Liquid Glass bar. 100% on-device, free and open source.
 
-[Español](README.es.md) · [Install](docs/INSTALL.md) · [User guide](docs/USER_GUIDE.md) ·
+[![macOS 26+](https://img.shields.io/badge/macOS-26%2B%20Tahoe-black?logo=apple)](docs/INSTALL.md)
+[![Apple silicon](https://img.shields.io/badge/Apple%20silicon-M1%2B-555?logo=apple)](docs/INSTALL.md)
+[![Swift 6](https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white)](Packages/SubtitulaCore)
+[![On-device AI](https://img.shields.io/badge/AI-100%25%20on--device-2ea44f)](SECURITY.md)
+[![Latest release](https://img.shields.io/github/v/release/LuisMr1997/subtitula)](https://github.com/LuisMr1997/subtitula/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
+[Website](https://luismr1997.github.io/subtitula/) · [Español](README.es.md) ·
+[Install](docs/INSTALL.md) · [User guide](docs/USER_GUIDE.md) ·
 [Troubleshooting](docs/TROUBLESHOOTING.md) · [Architecture](docs/ARCHITECTURE.md)
 
-![Subtitula subtitles bar](docs/images/bar-subtitles.png)
+![Subtitula showing live Spanish subtitles of an English meeting on a Mac](docs/images/bar-subtitles.png)
 
 </div>
 
@@ -105,6 +115,33 @@ especially:
 - notarized releases and a CI workflow,
 - testing on 8 GB Macs and older Apple silicon,
 - speaker labels for meetings.
+
+## FAQ
+
+**Can it translate a Microsoft Teams, Zoom or Google Meet call in real time?**
+Yes. Pick the meeting app (or the whole Mac) in the menu and Subtitula shows Spanish captions of
+what the other people say, about 2 seconds after they speak. It works with headphones and AirPods.
+
+**Does it work with YouTube, Netflix, podcasts or online classes?**
+Yes, with any app that plays audio: browsers, video players, podcast apps, course platforms.
+
+**Is it free? Does it need an internet connection or an API key?**
+It is free and open source (MIT). No account, no API key, no subscription. The internet is only
+used once, to download the speech and translation models.
+
+**Is my audio sent to the cloud?**
+No. Whisper speech recognition and the translation run on your Mac. Nothing is uploaded or stored.
+
+**Which languages does it understand?**
+Whisper recognizes 99 spoken languages (English, Portuguese, French, German, Italian, Japanese,
+Chinese, Korean…) and detects the language automatically. The output is Spanish.
+
+**How is it different from macOS Live Captions?**
+Live Captions transcribes, it does not translate. Subtitula transcribes *and* translates to
+Spanish, and lets you choose which app to listen to.
+
+**Does it transcribe my microphone?**
+No. It only hears what your apps play, not your own voice.
 
 ## Credits and license
 
