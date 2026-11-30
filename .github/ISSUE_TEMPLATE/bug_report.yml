@@ -1,0 +1,51 @@
+name: Bug report
+description: Something doesn't work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Select "Microsoft Teams" in Escuchar
+        2. Press Empezar a traducir
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: What were you listening to?
+      placeholder: Teams call in English, YouTube video in French, ...
+  - type: input
+    id: mac
+    attributes:
+      label: Mac model and memory
+      placeholder: MacBook Air M2, 16 GB
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: macOS and Xcode versions
+      placeholder: macOS 26.1, Xcode 26.1
+    validations:
+      required: true
+  - type: dropdown
+    id: engine
+    attributes:
+      label: Translation engine
+      options: [Apple Translation, TranslateGemma, Not sure]
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Output of `log show --last 5m --predicate 'subsystem == "com.luismarin.Dictado"'`
+      render: text

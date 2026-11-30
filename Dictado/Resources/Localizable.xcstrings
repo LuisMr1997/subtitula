@@ -1,0 +1,406 @@
+{
+  "sourceLanguage" : "es",
+  "strings" : {
+    "%lld pt · se ajusta a la fuente" : {
+
+    },
+    "Abajo" : {
+
+    },
+    "Abrir Consola" : {
+
+    },
+    "Abrir Dictado al iniciar sesión" : {
+
+    },
+    "Acceso" : {
+
+    },
+    "Acceso directo" : {
+
+    },
+    "Acerca de" : {
+
+    },
+    "Actívalo en Ajustes del Sistema › General › Ítems de inicio." : {
+
+    },
+    "Ajustes" : {
+
+    },
+    "Ajustes de Dictado" : {
+
+    },
+    "Al abrir Dictado desde el Escritorio, Launchpad o el Dock se abren los Ajustes." : {
+
+    },
+    "Alemán" : {
+
+    },
+    "Alguien está hablando" : {
+
+    },
+    "Alto" : {
+
+    },
+    "Ancho" : {
+
+    },
+    "Apariencia" : {
+
+    },
+    "Apple (rápido)" : {
+
+    },
+    "Arrastra la barra para moverla" : {
+
+    },
+    "Arriba" : {
+
+    },
+    "Audio" : {
+
+    },
+    "Barra" : {
+
+    },
+    "Cargado" : {
+
+    },
+    "Centrar horizontalmente" : {
+
+    },
+    "Chino" : {
+
+    },
+    "Cine" : {
+
+    },
+    "Claro" : {
+
+    },
+    "Color automático según el tono" : {
+
+    },
+    "Color de fondo" : {
+
+    },
+    "Color del texto" : {
+
+    },
+    "Contraste" : {
+
+    },
+    "Conversación" : {
+
+    },
+    "Core Audio falló en %@ (%d)." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Core Audio falló en %1$@ (%2$d)."
+          }
+        }
+      }
+    },
+    "Coreano" : {
+
+    },
+    "Crear en el Escritorio" : {
+
+    },
+    "Debajo de cada traducción, en modo Subtítulos." : {
+
+    },
+    "Descargado" : {
+
+    },
+    "Descargando TranslateGemma…" : {
+
+    },
+    "Descargando Whisper…" : {
+
+    },
+    "Descargar" : {
+
+    },
+    "Detectar automáticamente" : {
+
+    },
+    "Detener traducción" : {
+
+    },
+    "Detenido" : {
+
+    },
+    "Empezar" : {
+
+    },
+    "Empezar a traducir" : {
+
+    },
+    "Empezar a traducir al abrir la app" : {
+
+    },
+    "En disco" : {
+
+    },
+    "En silencio" : {
+
+    },
+    "Error: %@" : {
+
+    },
+    "Escuchando: %@" : {
+
+    },
+    "Escuchando… la traducción aparecerá aquí" : {
+
+    },
+    "Escuchar" : {
+
+    },
+    "Español" : {
+
+    },
+    "Espera a que termine cada frase: más contexto, más retraso." : {
+
+    },
+    "Esquinas" : {
+
+    },
+    "Estilo" : {
+
+    },
+    "Estilos rápidos" : {
+
+    },
+    "Fijar barra" : {
+
+    },
+    "Fijar barra (los clics la atraviesan)" : {
+
+    },
+    "Formato" : {
+
+    },
+    "Francés" : {
+
+    },
+    "Frases completas" : {
+
+    },
+    "General" : {
+
+    },
+    "Glass claro" : {
+
+    },
+    "Glass oscuro" : {
+
+    },
+    "Glass transparente" : {
+
+    },
+    "Idioma original" : {
+
+    },
+    "Idiomas de Apple" : {
+
+    },
+    "Inglés" : {
+
+    },
+    "Inicio" : {
+
+    },
+    "Intensidad del tinte" : {
+
+    },
+    "Interacción" : {
+
+    },
+    "Italiano" : {
+
+    },
+    "Japonés" : {
+
+    },
+    "La app elegida no tiene procesos de audio activos." : {
+
+    },
+    "Las palabras aparecen ~2–3 s después de dichas y nunca cambian." : {
+
+    },
+    "Lectura" : {
+
+    },
+    "Libre (arrastrar)" : {
+
+    },
+    "Liquid Glass" : {
+
+    },
+    "Listo" : {
+
+    },
+    "Los clics atraviesan la barra, útil sobre Teams o videos. Se desactiva desde el menú." : {
+
+    },
+    "Marquesina" : {
+
+    },
+    "Marquesina (1 línea)" : {
+
+    },
+    "Material" : {
+
+    },
+    "Modelos" : {
+
+    },
+    "Modelos locales" : {
+
+    },
+    "Mostrar barra" : {
+
+    },
+    "Mostrar en Finder" : {
+
+    },
+    "Mostrar en el Dock" : {
+
+    },
+    "Mostrar idioma y texto original" : {
+
+    },
+    "Motor de traducción" : {
+
+    },
+    "Negrita" : {
+
+    },
+    "No disponible" : {
+
+    },
+    "Ocultar barra" : {
+
+    },
+    "Opacidad" : {
+
+    },
+    "Oscuro" : {
+
+    },
+    "Pausar" : {
+
+    },
+    "Portugués" : {
+
+    },
+    "Posición" : {
+
+    },
+    "Preparando TranslateGemma…" : {
+
+    },
+    "Preparando Whisper…" : {
+
+    },
+    "Registro" : {
+
+    },
+    "Restablecer apariencia" : {
+
+    },
+    "Ritmo" : {
+
+    },
+    "Ruso" : {
+
+    },
+    "Salir" : {
+
+    },
+    "Si un idioma no está descargado, Dictado usa TranslateGemma para ese idioma." : {
+
+    },
+    "Sistema" : {
+
+    },
+    "Subtítulos" : {
+
+    },
+    "Subtítulos (2 líneas)" : {
+
+    },
+    "Superficie" : {
+
+    },
+    "Sólido" : {
+
+    },
+    "Tamaño" : {
+
+    },
+    "Tamaño de fuente" : {
+
+    },
+    "Tamaño y posición" : {
+
+    },
+    "Texto" : {
+
+    },
+    "Tinte" : {
+
+    },
+    "Todo corre en tu Mac con el Neural Engine y la GPU. El audio nunca sale del equipo." : {
+
+    },
+    "Todo el audio del Mac" : {
+
+    },
+    "Todo se procesa en tu Mac" : {
+
+    },
+    "Tono" : {
+
+    },
+    "Traducción" : {
+
+    },
+    "Traducción en vivo de cualquier app a español, 100 % en tu Mac." : {
+
+    },
+    "Traducción · 55 idiomas · Google (Gemma)" : {
+
+    },
+    "Traducir a" : {
+
+    },
+    "TranslateGemma (más natural)" : {
+
+    },
+    "Ubicación" : {
+
+    },
+    "Velocidad base" : {
+
+    },
+    "Versión %@" : {
+
+    },
+    "Voz a texto · 99 idiomas · OpenAI (MIT)" : {
+
+    },
+    "~0,1 s por frase. Ideal para seguir conversaciones." : {
+
+    },
+    "~1 s por frase y 2,2 GB de memoria. Traducciones más naturales." : {
+
+    }
+  },
+  "version" : "1.0"
+}

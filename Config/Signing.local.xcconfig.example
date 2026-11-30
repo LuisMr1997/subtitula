@@ -1,0 +1,8 @@
+// Copy to Signing.local.xcconfig (git-ignored) to sign with your own certificate.
+// List available identities with: security find-identity -v -p codesigning
+// A free self-signed "Code Signing" certificate from Keychain Access works too.
+CODE_SIGN_IDENTITY = Your Certificate Name
+// With an Apple Developer account you can use automatic signing instead:
+// CODE_SIGN_STYLE = Automatic
+// CODE_SIGN_IDENTITY = Apple Development
+// DEVELOPMENT_TEAM = ABCDE12345
